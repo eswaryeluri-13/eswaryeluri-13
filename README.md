@@ -8,8 +8,7 @@ I’m Eswar, an AI engineer and full-stack developer based in India. I like work
 
 | Project | What I built | Tools |
 | --- | --- | --- |
-| [Live Face Authentication](https://github.com/eswaryeluri-13/Face_Authentication) | A desktop application that brings face recognition, camera capture, and account sign-in into one Tkinter interface. SQLite stores the user records. | Python · OpenCV · SQLite |
-| [Student Learning Network](https://github.com/eswaryeluri-13/Student-Learning-Enhancement-Application) | A peer recommendation system that helps students find collaborators who share their technology interests. | Peer matching · Collaborative learning |
+| [Flyer Marhaba](https://eswaryeluri-13.github.io/My-Portfolio/#flyer-marhaba) | A vision model extracts product offers from retailer flyers. A React app lets users browse the offers, save filters, and compare promotions. | OpenAI · AWS S3 · Supabase · React |
 | [Accessify](https://github.com/eswaryeluri-13/Accessify_Ecommerce_website) | A shopper can browse products, manage a cart, and place an order through a React storefront connected to an Express API. | React · Express · MongoDB |
 | [Royal Hotel](https://github.com/eswaryeluri-13/Royal-Hotel-ReactJS-and-Spring-Integration) | A React client and Spring Boot backend for hotel management, with Spring Security handling authentication and authorization. | React · Spring Boot · Spring Security |
 
