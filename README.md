@@ -15,6 +15,4 @@ I’m Eswar, an AI engineer and full-stack developer based in India. I like work
 
 ### Behind the code
 
-My background includes UI design at VASCAN Solutions and web development at APSSDC. That combination shapes how I approach full-stack AI work. I start with what someone needs to do on screen, then design the service and model integration that make it possible.
-
-I studied at SRM University AP (B.Tech, 2021–2025). You can also find me solving problems on [LeetCode](https://leetcode.com/eswaryeluri_13/) and [Codeforces](https://codeforces.com/profile/yeluri_eswar).
+My background includes UI design at VASCAN Solutions and web development at APSSDC and working as AI Engineer at Vivriti Next. That combination shapes how I approach full-stack AI work. I start with what someone needs to do on screen, then design the service and model integration that make it possible.
